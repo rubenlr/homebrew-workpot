@@ -1,6 +1,6 @@
 cask "workpot" do
-  version "0.0.8"
-  sha256 "7cb0491efee3104df7dbf9454438e09224ffd68646375bc831bd1aacd0185ba2"
+  version "0.0.9"
+  sha256 "0756689c1a4e3186b8cd947d66112090c20c802e1c064abbd81c08039a254d86"
 
   url "https://github.com/rubenlr/workpot/releases/download/v#{version}/Workpot-#{version}-aarch64.tar.gz"
   name "Workpot"
