@@ -3,8 +3,8 @@ class Workpot < Formula
   homepage "https://github.com/rubenlr/workpot"
   # The macOS tarball is the default, so that the formula has a URL on every machine. Where
   # there is no binary, `depends_on arch:` below stops the installation with the reason.
-  url "https://github.com/rubenlr/workpot/releases/download/v0.2.5/workpot-0.2.5-aarch64-apple-darwin.tar.gz"
-  sha256 "fc0bfb11aab6a3e730388b4dcd77ca81d34e51c269b2e0e7cba9e4085296212b"
+  url "https://github.com/rubenlr/workpot/releases/download/v0.2.6/workpot-0.2.6-aarch64-apple-darwin.tar.gz"
+  sha256 "682723153a7b182e4f4b460108a0273c7f4dadc5e86024da32024be11604d779"
   license "Unlicense"
 
   on_macos do
@@ -15,8 +15,8 @@ class Workpot < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/rubenlr/workpot/releases/download/v0.2.5/workpot-0.2.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cd6629d0f1126b295971b428ad6e426c23a8bffcb32bf1839d167ee6fba4baa2"
+      url "https://github.com/rubenlr/workpot/releases/download/v0.2.6/workpot-0.2.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f19557cd94f827f310b1a3ce7767261b6dab791738c5fac6b11cd5c4a667ef0f"
     end
   end
 
