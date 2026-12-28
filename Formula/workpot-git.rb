@@ -3,8 +3,8 @@ class WorkpotGit < Formula
   homepage "https://github.com/rubenlr/workpot/blob/master/docs/git-commands.md"
   # The macOS tarball is the default, so that the formula has a URL on every machine. Where
   # there is no binary, `depends_on arch:` below stops the installation with the reason.
-  url "https://github.com/rubenlr/workpot/releases/download/v0.2.9/workpot-git-0.2.9-aarch64-apple-darwin.tar.gz"
-  sha256 "77bf6c383eee0624bed4de50db809de2fa7d186ef6bb302428c1e58ca0b70de0"
+  url "https://github.com/rubenlr/workpot/releases/download/v0.2.10/workpot-git-0.2.10-aarch64-apple-darwin.tar.gz"
+  sha256 "2cdd1565b1d48e82d4a88a3494d706c9ee88d4726c5266397d0e30d324481ae4"
   license "Unlicense"
 
   # The commands need git 2.39, which macOS ships since Sonoma. On Linux the git of the
@@ -19,8 +19,8 @@ class WorkpotGit < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/rubenlr/workpot/releases/download/v0.2.9/workpot-git-0.2.9-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f475fe9439f06d162122101dfed88e1df25c7e2cbf4cfe036e12d2ae928eb3d5"
+      url "https://github.com/rubenlr/workpot/releases/download/v0.2.10/workpot-git-0.2.10-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "54d6936ce3e4d3d5e7aac59689812609a26299710255660ef80d1f163381861b"
     end
   end
 
